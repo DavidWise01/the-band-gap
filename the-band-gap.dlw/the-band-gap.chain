@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1710
+slug  : the-band-gap
+seal  : 4f83af6d3c5eea17a9ea9c090fb5cef9a2324dcb6c5d973d2102a99f9ab5550f
+prev  : cf96fcff3ba7f73a2182261b3fe3bf95851b53ca578bfd2294786b587897bf78
+link  : d7c65efedb2fadeed6e28f5e0be825a6a9dd249465b5edead813fe42498169ed
+head  : d6169771b899f713128e0735ede34f30dbe65f4016bf7e694d1dda563257eb3b
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
